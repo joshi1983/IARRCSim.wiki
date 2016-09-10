@@ -19,3 +19,7 @@ All 3D geometry is represented by an array of shapes.  Shapes include things lik
 ##GPS Sensor
 
 All "backdrops", things like St. Denis Centre Stadium and Thunderbird Stadium include GPS coordinates and an orientation angle.  This is enough information to calculate latitude and longitude based on coordinates in the simulator.  Any time the GPS api is called, the calculation is calculated using simple linear algebra and printed out.
+
+##Improvements/Bugs
+
+All ideas for improvements or bugs found should be reported as an issue on github.
