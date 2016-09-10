@@ -2,7 +2,15 @@ This page is intended for anyone wanting to get a high level understanding of ho
 
 ##Custom HTTP Server
 
-The web application is hosted using a custom HTTP server built with the winsock api.
+The web application is hosted using a custom HTTP server built with the winsock api.  The HTTP server is quite limited and inefficient in that no HTTP compression is supported and TCP/IP connections are closed after every HTTP response is written.  
+
+The custom HTTP server was a quick and dirty solution for getting the simulator working across multiple platforms without having to study HTTP server libraries for c++ in depth.
+
+##Server Side Includes(SSI)
+
+The web application uses a templating language similar to serverside includes for all .thtml files.  SSI seemed like the simplest type of language to implement for organizing reused common headers, footers into unduplicated source files.  Since a custom HTTP server was implemented, supporting PHP didn't seem like an option.
+
+The server side includes was another quick and dirty solution that could likely be replaced with something like PHP eventually.
 
 ##Loading 3D Models
 
