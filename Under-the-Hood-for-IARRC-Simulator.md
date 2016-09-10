@@ -10,7 +10,7 @@ The custom HTTP server was a quick and dirty solution for getting the simulator 
 
 The web application uses a templating language similar to serverside includes for all .thtml files.  SSI seemed like the simplest type of language to implement for organizing reused common headers, footers into unduplicated source files.  Since a custom HTTP server was implemented, supporting PHP didn't seem like an option.
 
-The server side includes was another quick and dirty solution that could likely be replaced with something like PHP eventually.
+The server side includes was another quick and dirty solution that could likely be replaced with something like PHP eventually.  Maybe a very JavaScript-heavy solution could work instead of compiling HTML on the server.
 
 ##Loading 3D Models
 
