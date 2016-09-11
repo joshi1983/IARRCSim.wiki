@@ -28,7 +28,7 @@ OpenGL is used for all 3D rendering because it is platform independent and well 
 
 ##GPS Sensor
 
-All "backdrops", things like St. Denis Centre Stadium and Thunderbird Stadium include GPS coordinates and an orientation angle.  This is enough information to calculate latitude and longitude based on coordinates in the simulator.  Any time the GPS api is called, the calculation is calculated using simple linear algebra and printed out.
+All "backdrops", things like St. Denis Centre Stadium and Thunderbird Stadium, include GPS coordinates and an orientation angle.  This is enough information to calculate latitude and longitude based on coordinates in the simulator.  Any time the GPS api is called, the calculation is calculated using simple linear algebra and printed out.
 
 ##Further Reading
 
