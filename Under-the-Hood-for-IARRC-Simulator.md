@@ -24,6 +24,8 @@ All images and textures are represented using simple, uncompressed bitmap files.
 
 All 3D geometry is represented by an array of shapes.  Shapes include things like ramps, pylons, tunnels, and polygons.  The array is used when rendering all graphics in a window using OpenGL.  The array is also used to calculate distance along rays from a depth sensor like LIDAR or ultrasonic to intersections with the geometry.
 
+OpenGL is used for all 3D rendering because it is platform independent and well documented.
+
 ##GPS Sensor
 
 All "backdrops", things like St. Denis Centre Stadium and Thunderbird Stadium include GPS coordinates and an orientation angle.  This is enough information to calculate latitude and longitude based on coordinates in the simulator.  Any time the GPS api is called, the calculation is calculated using simple linear algebra and printed out.
